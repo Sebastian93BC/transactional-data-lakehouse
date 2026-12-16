@@ -1,0 +1,1 @@
+"""Transactional module (DuckDB) definitions."""

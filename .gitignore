@@ -1,0 +1,38 @@
+# Sistema / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Entornos y cachés Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Secretos y credenciales
+.env
+.env.*
+!.env.example
+*service-account*.json
+credentials/
+
+# Datos locales, DuckDB y estado Dagster
+data/
+respaldo/
+local_dev/
+.dagster/
+*.db
+*.db.wal
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Planificación y notas locales
+hito.txt
+notas.txt
+PLAN.md
