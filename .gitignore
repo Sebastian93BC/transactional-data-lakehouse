@@ -36,3 +36,6 @@ local_dev/
 hito.txt
 notas.txt
 PLAN.md
+
+# Capas clonadas localmente (sin submódulo Git)
+.modules/
